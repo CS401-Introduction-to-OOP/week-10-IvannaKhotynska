@@ -1,0 +1,15 @@
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.AssemblyInfoInputs.cache
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.AssemblyInfo.cs
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.csproj.CoreCompileInputs.cache
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.sourcelink.json
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\bin\Debug\net10.0\AdvParty.exe
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\bin\Debug\net10.0\AdvParty.deps.json
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\bin\Debug\net10.0\AdvParty.runtimeconfig.json
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\bin\Debug\net10.0\AdvParty.dll
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\bin\Debug\net10.0\AdvParty.pdb
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.dll
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\refint\AdvParty.dll
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.pdb
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\AdvParty.genruntimeconfig.cache
+C:\Users\user\RiderProjects\week-10-IvannaKhotynska\AdvParty\AdvParty\obj\Debug\net10.0\ref\AdvParty.dll
